@@ -1,13 +1,13 @@
 {
   "name": "affitor",
   "displayName": "Affitor",
-  "version": "0.1.1",
-  "description": "Read your Affitor affiliate programs in Cursor: partners, commissions, earnings, payouts and billing. Read-only; sign in with your Affitor account.",
+  "version": "0.1.2",
+  "description": "Ask about your Affitor affiliate programs: partners, commissions, earnings, payouts and billing. Reads the programs you share; makes changes only if you allow them.",
   "author": {
     "name": "Affitor",
     "email": "hello@affitor.com"
   },
-  "homepage": "https://affitor.com/docs/api-reference/mcp",
+  "homepage": "https://affitor.com/docs/ai/mcp",
   "repository": "https://github.com/Affitor/cursor-plugin",
   "license": "MIT",
   "keywords": [
